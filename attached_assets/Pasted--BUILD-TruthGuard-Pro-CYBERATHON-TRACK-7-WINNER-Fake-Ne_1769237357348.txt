@@ -1,0 +1,111 @@
+🏆 BUILD "TruthGuard Pro" - CYBERATHON TRACK 7 WINNER: Fake News & Disinformation Detection Platform
+
+PROBLEM: BlackOps Pvt Ltd Track 7 - Detect disinformation via SOURCE CREDIBILITY, CONTENT ANALYSIS, ENTITY VERIFICATION, TRANSPARENCY REPORTING
+
+CREATE PRODUCTION-READY FULL-STACK APP with JUDGE-WOWING UI/UX:
+
+📱 TECH STACK (Production Grade):
+FRONTEND: React 18 + Vite + TailwindCSS + Framer Motion + Lucide React + Recharts + React Hook Form
+BACKEND: FastAPI (faster than Flask) + HuggingFace Transformers + spaCy + NewsAPI + python-multipart
+ML: BERT (roberta-base-openai-detector) + Custom Credibility Scorer
+DATABASE: SQLite + SQLAlchemy (persistent history)
+PDF: ReportLab + QR codes
+AUTH: JWT + bcrypt
+
+text
+
+📂 PERFECT PROJECT STRUCTURE:
+truthguard-pro/
+├── backend/
+│ ├── main.py (FastAPI app)
+│ ├── models/
+│ │ ├── detector.py (BERT + spaCy pipeline)
+│ │ ├── credibility.py (source scoring)
+│ │ └── database.py (SQLite ORM)
+│ ├── api/
+│ │ ├── endpoints.py (analysis, dashboard, export)
+│ │ └── auth.py
+│ ├── requirements.txt
+│ └── .env
+├── frontend/
+│ ├── src/
+│ │ ├── components/ui/ (shadcn/ui components)
+│ │ ├── pages/ (Home, Dashboard, Results)
+│ │ ├── hooks/useDetection.ts
+│ │ └── lib/utils.ts
+│ ├── tailwind.config.js
+│ └── vite.config.ts
+├── replit.nix (multi-language support)
+└── README.md (judge documentation)
+
+text
+
+🔥 WINNING FEATURES (Judges Love These):
+
+1. **REAL-TIME ANALYSIS** (2-3 sec response):
+   - URL/Text input → BERT classification + spaCy NER
+   - Multi-factor score: Content(40%) + Source(30%) + Entities(30%)
+   - Color-coded radial progress (green→yellow→red)
+
+2. **JUDGE DASHBOARD**:
+   - Live analytics charts (scans/hour, accuracy trends)
+   - Bulk upload (CSV of 100+ URLs)
+   - Audit trail table (every decision logged)
+
+3. **TRANSPARENCY REPORT** (PDF Export):
+   - Model confidence scores per factor
+   - Evidence highlights (sensational words, fake entities)
+   - Source credibility breakdown + NewsAPI verification
+   - QR code linking to online audit
+
+4. **PRO UI/UX** (Dark glassmorphism):
+   - Loading skeletons + micro-animations
+   - Responsive (mobile→desktop)
+   - Accessibility (ARIA labels, keyboard nav)
+   - PWA ready (offline cache)
+
+🎯 API ENDPOINTS (Production Ready):
+POST /api/v1/analyze → {score: 0.87, breakdown: {...}, evidence: [...]}
+GET /api/v1/dashboard → {history: [...], stats: {...}}
+GET /api/v1/export/{id} → PDF stream
+POST /api/v1/auth/login → JWT token
+POST /api/v1/bulk → CSV processing
+
+text
+
+⚙️ AUTOMATIC DEPLOYMENT COMMANDS:
+```bash
+# Backend (port 8000)
+uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
+
+# Frontend (port 3000, proxy backend)
+npm run dev
+
+# Database auto-init
+python backend/models/database.py
+📦 REQUIRED PACKAGES (One-click install):
+
+text
+Backend: fastapi uvicorn transformers torch spacy newsapi-python reportlab qrcode[pil] python-jose[cryptography] passlib[bcrypt] sqlalchemy alembic python-multipart
+Frontend: react react-dom react-router-dom @hookform/resolvers lucide-react recharts framer-motion @radix-ui/react-dialog
+🎨 JUDGE IMPRESSION FEATURES:
+
+Cyberathon Track 7 badge on homepage
+
+"Built in Coimbatore, India" footer
+
+Live demo data (pre-loaded fake news samples)
+
+Performance metrics (processing time, accuracy)
+
+Source code transparency (GitHub-style viewer)
+
+🚀 ONE-CLICK PRODUCTION:
+
+Auto-generates .env template (NEWSAPI_KEY required)
+
+Custom domain deploy button
+
+HTTPS automatic
+
+Multi-language support (replit.nix)
